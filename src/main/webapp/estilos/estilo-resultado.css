@@ -1,0 +1,105 @@
+/* Fondo oscuro estilo "gaming" */
+body {
+  font-family: 'Orbitron', sans-serif;
+  background: linear-gradient(135deg, #0f2027 0%, #203a43 50%, #2c5364 100%);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: #fff;
+}
+
+/* Contenedor central */
+.container {
+  background: rgba(20, 20, 20, 0.9);
+  padding: 40px 50px;
+  border-radius: 15px;
+  box-shadow: 0 0 25px rgba(0, 255, 204, 0.6);
+  text-align: center;
+  width: 100%;
+  max-width: 420px;
+  animation: fadeIn 0.7s ease-in-out;
+  border: 2px solid #00ffc3;
+}
+
+/* Animación de entrada */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Título */
+h2 {
+  font-size: 22px;
+  color: #00ffc3;
+  margin-bottom: 20px;
+  font-weight: bold;
+  text-shadow: 0 0 8px #00ffc3, 0 0 15px #00f7ff;
+  text-transform: uppercase;
+}
+
+/* Mensaje de resultado */
+.resultado {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 15px 0;
+  padding: 15px;
+  border-radius: 8px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* Estado de ganador */
+.resultado.ganaste {
+  background-color: rgba(0, 255, 195, 0.1);
+  color: #00ffc3;
+  border: 2px solid #00ffc3;
+  text-shadow: 0 0 10px #00ffc3, 0 0 20px #00f7ff, 0 0 30px #00e6ac;
+  animation: brilla 1.5s infinite alternate;
+}
+
+/* Estado de pista */
+.resultado.pista {
+  background-color: rgba(255, 0, 204, 0.1);
+  color: #ff00cc;
+  border: 2px solid #ff00cc;
+  text-shadow: 0 0 6px #ff00cc, 0 0 12px #ff33ff;
+}
+
+/* Animación */
+@keyframes brilla {
+  from { transform: scale(1); }
+  to { transform: scale(1.05); }
+}
+
+/* Cantidad de intentos */
+.intentos {
+  font-size: 16px;
+  margin-top: 10px;
+  color: #ccc;
+  font-style: italic;
+  letter-spacing: 0.5px;
+}
+
+/* Links estilo arcade */
+a {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 25px;
+  background: linear-gradient(135deg, #ff00cc, #3333ff);
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 13px;
+  text-transform: uppercase;
+  transition: transform 0.2s, box-shadow 0.3s;
+  box-shadow: 0 0 12px #ff00cc;
+}
+
+a:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 20px #ff00cc, 0 0 25px #3333ff;
+}
